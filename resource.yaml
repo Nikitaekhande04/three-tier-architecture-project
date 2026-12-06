@@ -1,0 +1,12 @@
+<Resource
+ name="jdbc/TestDB"
+ auth="Container"
+ type="javax.sql.DataSource"
+ maxTotal="50"
+ maxIdle="10"
+ maxWaitMillis="10000"
+ username="admin"
+ password="Admin12345"
+ driverClassName="com.mysql.jdbc.Driver"
+ url="jdbc:mysql://three-tier-mysql.cxmi0qe20ma1.ap-south-1.rds.amazonaws.com:3306/applicationdb?useUnicode=true&amp;characterEncoding=UTF-8"
+ />
